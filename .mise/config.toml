@@ -4,7 +4,7 @@
 [tools]
 go = "1.27.5"
 golangci-lint = "2.16.0"
-lefthook = "2.3.2"
+lefthook = "2.3.3"
 node = "26.15.0"
 oxfmt = "0.75.0"
 zizmor = "1.33.1"
